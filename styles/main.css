@@ -1,0 +1,136 @@
+/* BASIC BODY STYLES */
+/* Sets font family and background color as requested */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container for consistent spacing */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Header styles */
+h1 {
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #555;
+    font-size: 1.2em;
+    margin-top: 20px;
+}
+
+/* Form group styles */
+/* Provides spacing between form fields */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* Label styles */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input field styles */
+/* Padding, spacing, and borders for form inputs */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Textarea specific */
+textarea {
+    resize: vertical;
+}
+
+/* Small helper text */
+small {
+    display: block;
+    margin-top: 5px;
+    color: #666;
+    font-size: 12px;
+}
+
+/* Submit button styles */
+input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+/* ERROR CLASS */
+.error {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 10px;
+    border: 1px solid #c62828;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.error ul {
+    margin: 5px 0 0 20px;
+}
+
+/* SUCCESS CLASS  */
+.success {
+    background-color: #e8f5e8;
+    color: #2e7d32;
+    padding: 10px;
+    border: 1px solid #2e7d32;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Confirmation details styleS */
+.confirmation-details {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.confirmation-details p {
+    margin: 10px 0;
+    padding: 5px;
+    border-bottom: 1px solid #eee;
+}
+
+/* LINK STYLES */
+a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
